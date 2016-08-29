@@ -1,0 +1,1 @@
+Timepaq is a time attendance software which is used to calculate the work time, over time, shift schedule and more. For more details about Timepaq software visit [Wipaq.ae](http://www.wipaq.ae)
